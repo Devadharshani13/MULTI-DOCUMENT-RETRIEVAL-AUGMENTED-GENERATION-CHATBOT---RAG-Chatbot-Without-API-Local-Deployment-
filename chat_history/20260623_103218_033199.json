@@ -1,0 +1,89 @@
+{
+  "session_id": "20260623_103218_033199",
+  "title": "constractor ?",
+  "created_at": "2026-06-23T10:32:39.463138",
+  "updated_at": "2026-06-23T10:35:11.479689",
+  "messages": [
+    {
+      "role": "user",
+      "content": "constractor ?",
+      "sources": [],
+      "timestamp": "2026-06-23 10:32:39"
+    },
+    {
+      "role": "assistant",
+      "content": "Information not found in uploaded documents.",
+      "sources": [],
+      "timestamp": "2026-06-23 10:32:52"
+    },
+    {
+      "role": "user",
+      "content": "Which of the following statements is true regarding the order of execution of constructors in an \ninheritance hierarchy?",
+      "sources": [],
+      "timestamp": "2026-06-23 10:33:31"
+    },
+    {
+      "role": "user",
+      "content": "Which of the following statements is true regarding the order of execution of constructors in an \ninheritance hierarchy?",
+      "sources": [],
+      "timestamp": "2026-06-23 10:34:54"
+    },
+    {
+      "role": "assistant",
+      "content": "d. Base class constructor will be called followed by the derived class constructor.",
+      "sources": [
+        {
+          "filename": "25S - W03 - MCQ - Final.pdf",
+          "page_number": 1,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\25S - W03 - MCQ - Final.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "d646f929a55db3ffda8f7fa50039d03239d71574e53ea52790a05fdace499008_0",
+          "distance": 0.2149907350540161,
+          "relevance_score": 78.5,
+          "text": "PROGRAMMING IN JAVA \n Assignment 03  \nTYPE OF QUESTION:  MCQ \nNumber of questions: 10              Total marks: 10 × 1 = 10 \n \nNPTEL Online Certification Courses \nIndian Institute of Technology Kharagpur \nNOC26-CS36 (Jan-2026 25S) \n \n \nQUESTION 1:  \nWhich of the following statements is true regarding the order of execution of constructors in an \ninheritance hierarchy? \na. Derived class constructor will be called followed by the base class constructor. \nb. Only Base class constructor will be called. \nc. Only derived class constructor will be called. \nd. Base class constructor will be called followed by the derived class constructor. \nCorrect Answer:  d \nd. Base class constructor will be called followed by the derived class constructor. \nDetailed Solu�on: \nOn object creation of a derived class, Java ensures that the base (parent) class constructor is executed \nfirst to initialize the parent's state before executing the derived class constructor."
+        },
+        {
+          "filename": "25S - W04 - MCQ - Final.pdf",
+          "page_number": 2,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\25S - W04 - MCQ - Final.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "6e40701309a86eef7c8453b4b352a2ed1dc5da5256857aa1a054e9a389b27b69_1",
+          "distance": 0.3606299161911011,
+          "relevance_score": 63.9,
+          "text": "NPTEL Online Certification Courses \nIndian Institute of Technology Kharagpur \n \nQUESTION 2:  \nWhich constructor is called first when an object of a child class is created? The method will be \naccessible.   \na. Child class constructor \nb. Parent class constructor \nc. Interface constructor \nd. Package constructor \nCorrect Answer: b \nb.  Parent class constructor \nDetailed Solution: \nThe parent class constructor is invoked ﬁrst automatically. \nThis happens through an implicit call to super(). \nRevisit inheritance basics and constructor order."
+        },
+        {
+          "filename": "25S - W03 - MCQ - Final.pdf",
+          "page_number": 9,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\25S - W03 - MCQ - Final.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "d646f929a55db3ffda8f7fa50039d03239d71574e53ea52790a05fdace499008_8",
+          "distance": 0.5012613534927368,
+          "relevance_score": 49.9,
+          "text": "NPTEL Online Certification Courses \nIndian Institute of Technology Kharagpur \n \nQUESTION 9:  \nWhich of the following statements about abstract classes in Java is correct? \na. Abstract classes can be instan�ated directly. \nb. An abstract class must contain at least one abstract method. \nc. A class inheri�ng from an abstract class must implement all its abstract methods unless it is \nitself abstract. \nd. Abstract classes can be marked as ﬁnal. \nCorrect Answer:  c \nc. A class inheri�ng from an abstract class must implement all its abstract methods unless it is \nitself abstract. \nDetailed Solu�on: \nAbstract classes cannot be instantiated. Any concrete subclass (non-abstract) must provide \nimplementations for all abstract methods defined in the parent abstract class."
+        },
+        {
+          "filename": "25S - W03 - MCQ - Final.pdf",
+          "page_number": 2,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\25S - W03 - MCQ - Final.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "d646f929a55db3ffda8f7fa50039d03239d71574e53ea52790a05fdace499008_1",
+          "distance": 0.5014634728431702,
+          "relevance_score": 49.9,
+          "text": "NPTEL Online Certification Courses \nIndian Institute of Technology Kharagpur \n \nQUESTION 2:  \nThe super() method is used to: \na. Call constructor of friend class \nb. Call constructor of the parent class \nc. Call constructor \nd. Is a declared method \nCorrect Answer:  b \nb. Call constructor of the parent class \nDetailed Solu�on: \nIn Java, `super()` is used to invoke the constructor of the immediate parent class. It allows the subclass \nto initialize the parent class's state."
+        },
+        {
+          "filename": "25S - W03 - MCQ - Final.pdf",
+          "page_number": 4,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\25S - W03 - MCQ - Final.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "d646f929a55db3ffda8f7fa50039d03239d71574e53ea52790a05fdace499008_3",
+          "distance": 0.5649473667144775,
+          "relevance_score": 43.5,
+          "text": "NPTEL Online Certification Courses \nIndian Institute of Technology Kharagpur \n \nQUESTION 4:  \nWhich of the following is NOT true regarding the final keyword in Java? \na. A ﬁnal method cannot be overridden in a subclass. \nb. A ﬁnal variable can only be assigned once. \nc. A ﬁnal class can have subclasses. \nd. A ﬁnal variable can be assigned during declara�on or in the constructor. \nCorrect Answer:  c \nc. A ﬁnal class can have subclasses. \nDetailed Solu�on: \nA class marked as `final` cannot be extended, meaning it cannot be subclassed (it cannot have any child \nclasses)."
+        }
+      ],
+      "timestamp": "2026-06-23 10:35:11"
+    }
+  ]
+}

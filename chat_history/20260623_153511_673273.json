@@ -1,0 +1,260 @@
+{
+  "session_id": "20260623_153511_673273",
+  "title": "What is the hotel name?",
+  "created_at": "2026-06-23T15:36:26.610278",
+  "updated_at": "2026-06-23T16:02:17.889660",
+  "messages": [
+    {
+      "role": "user",
+      "content": "What is the hotel name?",
+      "sources": [],
+      "timestamp": "2026-06-23 15:36:26"
+    },
+    {
+      "role": "assistant",
+      "content": "The hotel name is Kings Palace Hotel. This can be found in the text at the top of the document, under \"Hotel Name\" and \"Location\".",
+      "sources": [
+        {
+          "filename": "bill1.jpg",
+          "page_number": 1,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\bill1.jpg",
+          "doc_type": "jpg",
+          "chunk_id": "2f84cbac34821925044abafbded4f3f01271bd4eee12bbcfea48e66286c1b794_0",
+          "distance": 0.5136950016021729,
+          "relevance_score": 48.6,
+          "text": "From Bill\nRoom No\nANOAEIEIEMAPOXHEYNHPEZIQN\nNo\nBILL\n0004422\nToBill\nNo\nAOTAPIAEMOI\nKo.BInSON.\nEicoteexo\nMr/Mrs\nRoom Rate\nPALACE\nHOTEL\nKoc/Ka\nPOSI,\nC/o\nPersons\nΦpovtist\n\"Atoua\nCon.\nNr\nTEXT\nRoom\nDEBIT\nCREDIT\nBALANCE\na/a\nDate\n'Huep.\nAOE.\nKetuevov\nNo.\nXpEmoiG\nA.E.TOYP/KQNEEN/XEIQN\n'Ap.\n'YπOAOIOV\nTOURISTHOTELSS.A.\nSTAMP\n126\n**006\nKINGS PALACE HOTEL\n9X801204\n2\nAR/MENT\n126\n**1.982\n*1.988\n4,VENIZELOS AVE.\n9X801208\n3\n126\n**090\n2.078\nATHENS-GREEOE\n9X802361 BUFFET\n4\n126\n**1.180\n*3.258\n9X80\n2372RE/RANT\nCables:KINGOTELAthens\n126\n**110\n*3368\n5\n0×80\n4486BR/FAST\n6\n126\n*140\n20X80\n2673 BUFFET\nAR/MENT126\n**1.982\n*5.490\nTelephones:\n7\n20X80\n2677\n3623.231\n10lines\n8\nAR/MENT\n120\n**1.08\n**7.472\n21×80\n2061\n3623.331\n9\n126\n240\n*7.712\n3623.431\n21X80\n3798BAR\n》\n10\n126\n**110\n*7.822\nP2X807905BR/FAST\n11\n5962\n12\nDep84\nUNDER THE SAME\nMANAGEMENT\n13\n0981\n14\n15\nESPERIA PALACE HOTEL\n16\n22 STADIOU STREET\n17\nATHENS\n18\n19\n20\n21\n22\n23\nnEAATHE\n24\n25\nalamy\nImageID:2K308TN\nwww.alamy.com"
+        }
+      ],
+      "timestamp": "2026-06-23 15:36:40"
+    },
+    {
+      "role": "user",
+      "content": "total amount ?",
+      "sources": [],
+      "timestamp": "2026-06-23 15:37:54"
+    },
+    {
+      "role": "assistant",
+      "content": "Information not found in uploaded documents.",
+      "sources": [
+        {
+          "filename": "OOSE EXPT 1-6 updated.pdf",
+          "page_number": 88,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\OOSE EXPT 1-6 updated.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "db1096dfc552fe56e81431c85aa799222e7823122b204e027641a0007ed76ae4_134",
+          "distance": 0.6433405876159668,
+          "relevance_score": 35.7,
+          "text": "88  \nREQUEST PRODUCT: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nPAY FOR STOCK:"
+        }
+      ],
+      "timestamp": "2026-06-23 15:37:59"
+    },
+    {
+      "role": "user",
+      "content": "balance amount in bill",
+      "sources": [],
+      "timestamp": "2026-06-23 15:38:19"
+    },
+    {
+      "role": "assistant",
+      "content": "Information not found in uploaded documents.",
+      "sources": [
+        {
+          "filename": "OOSE EXPT 1-6 updated.pdf",
+          "page_number": 68,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\OOSE EXPT 1-6 updated.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "db1096dfc552fe56e81431c85aa799222e7823122b204e027641a0007ed76ae4_106",
+          "distance": 0.6170724034309387,
+          "relevance_score": 38.3,
+          "text": "transaction is held until the end of the business day. The merchant then reenters the \ntransaction via the gateway processor, the data is logged, and the debt is transferred \nto the account. The use of an ATM for cash advances is a similar process. \n68\n\n...[next snippet]...\n\nBusiness Bureau or similar organization to add credibility).\n So, there is a need for online and trusted credit card processing.\n \nSOFTWARE REQUIREMENT SPECIFICATION: \nINTRODUCTION: \nA credit card is a small plastic card issued to users as a system of payment. It allows \nits holder to buy goods and services based on the holder's promise to pay for these \ngoods and services. The issuer of the card creates a revolving account and grants a \nline of credit to the consumer (or the user) from which the user c an borrow money \nfor payment to a merchant or as a cash advance to the user. \nWhen a purchase is made the merchant swipes the card. The information goes to a \ngateway processor, which either accepts or rejects the transaction. If it is accepted, the \ntransaction is held until the end of the business day. The merchant then reenters the \ntransaction via the gateway processor, the data is logged, and the debt is transferred"
+        }
+      ],
+      "timestamp": "2026-06-23 15:38:27"
+    },
+    {
+      "role": "user",
+      "content": "Summarize this bill",
+      "sources": [],
+      "timestamp": "2026-06-23 15:38:55"
+    },
+    {
+      "role": "assistant",
+      "content": "Information not found in uploaded documents.",
+      "sources": [],
+      "timestamp": "2026-06-23 15:38:55"
+    },
+    {
+      "role": "user",
+      "content": "What dates are mentioned?",
+      "sources": [],
+      "timestamp": "2026-06-23 15:39:34"
+    },
+    {
+      "role": "assistant",
+      "content": "The dates mentioned in the document are not explicitly stated. The text does not provide any date information.",
+      "sources": [
+        {
+          "filename": "FDS unit 3 QB.pdf",
+          "page_number": 25,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\FDS unit 3 QB.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "6776e6705a11a7c11251a4da2ee95e071a81544b2127c30a35419d1f6f05bd3d_26",
+          "distance": 0.5692955255508423,
+          "relevance_score": 43.1,
+          "text": "sebetle\nstrateaiex\nRovecavten\nPage\nDate"
+        }
+      ],
+      "timestamp": "2026-06-23 15:39:40"
+    },
+    {
+      "role": "user",
+      "content": "room no  mentioned?",
+      "sources": [],
+      "timestamp": "2026-06-23 15:40:39"
+    },
+    {
+      "role": "assistant",
+      "content": "Information not found in uploaded documents.",
+      "sources": [],
+      "timestamp": "2026-06-23 15:40:39"
+    },
+    {
+      "role": "user",
+      "content": "how to analyze the bill",
+      "sources": [],
+      "timestamp": "2026-06-23 15:45:04"
+    },
+    {
+      "role": "assistant",
+      "content": "To analyze a bill, you would typically follow these steps:\n\n1. **Understand the Structure**: Look at the columns in the DataFrame (House_Number, Power_Consumption (kWh), Billing_Amount (Rs)) to understand what each column represents.\n\n2. **Identify Key Metrics**:\n   - **Power Consumption**: This is the amount of electricity used by a house.\n   - **Billing Amount**: This is the cost associated with the power consumption based on a rate or tariff.\n\n3. **Calculate Usage Costs**: Multiply the Power Consumption (kWh) by the Billing Rate to get the total billing amount for that house.\n\n4. **Analyze Trends**:\n   - Compare the billing amounts of different houses to identify any patterns or anomalies.\n   - Look at trends over time, such as seasonal variations in power consumption and corresponding billing amounts.\n\n5. **Identify High Usage Houses**: Houses with high Power Consumption (kWh) may require additional energy efficiency measures or higher rates.\n\n6. **Review Billing Details**:\n   - Check for any discrepancies between the calculated billing amount and the actual amount charged.\n   - Verify that all charges are correctly applied, including taxes and surcharges.\n\n7. **Optimize Energy Usage**: Based on the analysis, consider implementing energy-saving measures to reduce power consumption and lower costs.\n\n8. **Report Findings**:\n   - Prepare a report summarizing your findings, highlighting any trends or areas for improvement.\n   - Share this report with relevant stakeholders such as management, customers, or regulatory bodies.\n\nBy following these steps, you can effectively analyze the bill and make informed decisions to optimize energy usage and reduce costs.",
+      "sources": [
+        {
+          "filename": "FDS RECORDD -135.pdf",
+          "page_number": 39,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\FDS RECORDD -135.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "b9ebcfc09f41b8d336a7dbb02c50df81f81e30999f26456be778a6ab3d41cc12_73",
+          "distance": 0.6053577661514282,
+          "relevance_score": 39.5,
+          "text": "Sample Input and Output :  \n \nComplete Power Consumption Data: \n \n  House_Number  Power_Consumption (kWh)  Billing_Amount (Rs) \n0        H101                      350                 1750 \n1        H102                      420                 2100 \n2        H103                      300                 1500 \n3        H104                      500                 2500 \n4        H105                      280                 1400 \n \nFirst 3 Records: \n \n  House_Number  Power_Consumption (kWh)  Billing_Amount (Rs) \n0        H101                      350                 1750 \n1        H102                      420                 2100 \n2        H103                      300                 1500 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n                                                               \nResult: \nThe demonstration of the create a power consumption dataFrame was created and \nthe specified number of records were successfully extracted executed and verified."
+        },
+        {
+          "filename": "FDS RECORDD -135.pdf",
+          "page_number": 38,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\FDS RECORDD -135.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "b9ebcfc09f41b8d336a7dbb02c50df81f81e30999f26456be778a6ab3d41cc12_71",
+          "distance": 0.6298899054527283,
+          "relevance_score": 37.0,
+          "text": "Exp. No: 7.b \nDate: \n \n                            \n \n \n \nAim: \nTo create a power consumption DataFrame and extract the first few records. \nProcedure: \n \n1. Input Data: Accept smart grid details including house numbers, power \nconsumption values, and billing amounts. \n2. Create DataFrame: Use the smart grid details to create a DataFrame \nwhere house numbers, power consumption, and billing amounts are \nassigned as columns. \n3. Specify Number of Rows to Extract: Specify how many \ninitial records need to be inspected for system validation. \n4. Extract Rows: Based on the specified number, extract the \nrequired rows from the DataFrame using the appropriate \nfunction. \n5. Display Extracted Rows: Output the extracted power consumption records to \nthe screen. \n \nProgram : \n \n \nQuestion CO1 BTL \nScenario: \nDesign and implement a program that allows users to input lists of \nnames, ages, and cities in a customizable format. Transform the data"
+        },
+        {
+          "filename": "OOSE EXPT 1-6 updated.pdf",
+          "page_number": 81,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\OOSE EXPT 1-6 updated.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "db1096dfc552fe56e81431c85aa799222e7823122b204e027641a0007ed76ae4_122",
+          "distance": 0.6449589729309082,
+          "relevance_score": 35.5,
+          "text": "81  \npublic Retailer consumes; \npublic Credit card manages; \npublic void billpayment() { \n} \n \npublic void purchase() { \n} \n} \n \npublic class Retailer { \npublic Integer rid; \npublic String rname; \npublic Integer rphone; \npublic String email; \npublic Customer consumes; \n \npublic void validate() { \n} \n \npublic void billing() { \n} \n} \n \n \n \n \n \n \nRESULT: \n \nAll the UML diagrams for credit card processing were drawn and verified \nsuccessfully."
+        }
+      ],
+      "timestamp": "2026-06-23 15:45:41"
+    },
+    {
+      "role": "user",
+      "content": "hi",
+      "sources": [],
+      "timestamp": "2026-06-23 15:46:07"
+    },
+    {
+      "role": "assistant",
+      "content": "Information not found in uploaded documents.",
+      "sources": [],
+      "timestamp": "2026-06-23 15:46:07"
+    },
+    {
+      "role": "user",
+      "content": "hello",
+      "sources": [],
+      "timestamp": "2026-06-23 15:46:12"
+    },
+    {
+      "role": "assistant",
+      "content": "Information not found in uploaded documents.",
+      "sources": [],
+      "timestamp": "2026-06-23 15:46:12"
+    },
+    {
+      "role": "user",
+      "content": "detail information pf full stack development in smartplate ?",
+      "sources": [],
+      "timestamp": "2026-06-23 15:46:39"
+    },
+    {
+      "role": "assistant",
+      "content": "Information not found in uploaded documents.",
+      "sources": [
+        {
+          "filename": "qsp (1).docx",
+          "page_number": 1,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\qsp (1).docx",
+          "doc_type": "docx",
+          "chunk_id": "8675d727eb0d5b771c97bbd89655433b2c5774c5427ee29d69ade261e65019bb_0",
+          "distance": 0.5469217300415039,
+          "relevance_score": 45.3,
+          "text": "1. Project Overview (What it is)\nSmartPlate is a smart food redistribution platform that connects Donors, NGOs, Volunteers, and Admin to reduce food waste and ensure surplus food reaches people in need efficiently.\nIt follows a demand-driven approach, where NGOs raise requests and donors fulfill them.\n⚙️ 2. How the System Works (Workflow)\nNGO raises a request → with food requirement, location, urgency\nSystem prioritizes requests → using rule-based scoring\nDonors view requests → and accept based on availability\nVolunteer gets assigned → for pickup & delivery\nFood is delivered → with proof (geo-tag + timestamp)\nAdmin monitors everything → ensures trust & verification\n👉 This creates a complete, transparent redistribution cycle\n🏗️ 3. Project Structure (Architecture)\n📌 Frontend (Client Side)\nBuilt using React.js + Tailwind CSS\nHandles:\nUI (dashboards)\nForms (login, donation, requests)\nAPI calls to backend\n📌 Backend (Server Side)\nBuilt using Python (Flask)\nHandles:\nBusiness logic"
+        }
+      ],
+      "timestamp": "2026-06-23 15:46:51"
+    },
+    {
+      "role": "user",
+      "content": "how smartplate works",
+      "sources": [],
+      "timestamp": "2026-06-23 15:47:24"
+    },
+    {
+      "role": "assistant",
+      "content": "SmartPlate is a smart food redistribution platform that connects Donors, NGOs, Volunteers, and Admin to reduce food waste and ensure surplus food reaches people in need efficiently. It follows a demand-driven approach, where NGOs raise requests and donors fulfill them.\n\nThe system works as follows:\n\n1. **NGO Raising Requests**: NGOs raise a request with details such as the food requirement, location, and urgency.\n2. **Prioritization**: The system prioritizes these requests using rule-based scoring.\n3. **Donors Viewing Requests**: Donors view these requests and accept them based on their availability.\n4. **Volunteer Assignment**: Volunteers are assigned to pick up and deliver the food.\n5. **Food Delivery**: Food is delivered with proof, including geo-tagging and timestamps.\n6. **Admin Monitoring**: The Admin monitors everything to ensure trust and verification.\n\nThis creates a complete, transparent redistribution cycle.",
+      "sources": [
+        {
+          "filename": "qsp (1).docx",
+          "page_number": 1,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\qsp (1).docx",
+          "doc_type": "docx",
+          "chunk_id": "8675d727eb0d5b771c97bbd89655433b2c5774c5427ee29d69ade261e65019bb_0",
+          "distance": 0.44112586975097656,
+          "relevance_score": 55.9,
+          "text": "1. Project Overview (What it is)\nSmartPlate is a smart food redistribution platform that connects Donors, NGOs, Volunteers, and Admin to reduce food waste and ensure surplus food reaches people in need efficiently.\nIt follows a demand-driven approach, where NGOs raise requests and donors fulfill them.\n⚙️ 2. How the System Works (Workflow)\nNGO raises a request → with food requirement, location, urgency\nSystem prioritizes requests → using rule-based scoring\nDonors view requests → and accept based on availability\nVolunteer gets assigned → for pickup & delivery\nFood is delivered → with proof (geo-tag + timestamp)\nAdmin monitors everything → ensures trust & verification\n👉 This creates a complete, transparent redistribution cycle\n🏗️ 3. Project Structure (Architecture)\n📌 Frontend (Client Side)\nBuilt using React.js + Tailwind CSS\nHandles:\nUI (dashboards)\nForms (login, donation, requests)\nAPI calls to backend\n📌 Backend (Server Side)\nBuilt using Python (Flask)\nHandles:\nBusiness logic"
+        }
+      ],
+      "timestamp": "2026-06-23 15:47:44"
+    },
+    {
+      "role": "user",
+      "content": "room no mentioned?",
+      "sources": [],
+      "timestamp": "2026-06-23 16:02:08"
+    },
+    {
+      "role": "assistant",
+      "content": "Information not found in uploaded documents.",
+      "sources": [
+        {
+          "filename": "bill1.jpg",
+          "page_number": 1,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\bill1.jpg",
+          "doc_type": "jpg",
+          "chunk_id": "2f84cbac34821925044abafbded4f3f01271bd4eee12bbcfea48e66286c1b794_1",
+          "distance": 0.5955924987792969,
+          "relevance_score": 40.4,
+          "text": "3623.331   3623.431   》   9   21X80   3798BAR   126   240   *7.712\n10   P2X807905BR/FAST   126   **110   *7.822\n11   5962\nUNDER THE SAME   12   Dep84\nMANAGEMENT   13\n14   0981\n15\nESPERIA PALACE HOTEL   16\n22 STADIOU STREET   17\nATHENS\n18\n19\n20\n21\n22\n23\nnEAATHE   24\n25\nalamy   www.alamy.com   ImageID:2K308TN"
+        }
+      ],
+      "timestamp": "2026-06-23 16:02:17"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "session_id": "20260622_150410_242625",
+  "title": "uml goals",
+  "created_at": "2026-06-22T15:04:10.242625",
+  "updated_at": "2026-06-22T15:05:18.935878",
+  "messages": [
+    {
+      "role": "user",
+      "content": "uml goals",
+      "sources": [],
+      "timestamp": "2026-06-22 15:04:54"
+    },
+    {
+      "role": "assistant",
+      "content": "UML has several goals, including:\n\n1. Defining a general-purpose modeling language that all modelers can use.\n2. Making it simple to understand and use.\n3. Providing a visual representation of software systems.\n4. Describing both static (structure) and dynamic (behavior) aspects of systems.\n5. Supporting the development of OO applications.\n\nThese goals aim to create a comprehensive, standardized tool for modeling software and non-software systems effectively.",
+      "sources": [
+        {
+          "filename": "OOSE EXPT 1-6 updated.pdf",
+          "page_number": 1,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\OOSE EXPT 1-6 updated.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "db1096dfc552fe56e81431c85aa799222e7823122b204e027641a0007ed76ae4_1",
+          "distance": 0.5099734663963318
+        },
+        {
+          "filename": "OOSE EXPT 1-6 updated.pdf",
+          "page_number": 86,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\OOSE EXPT 1-6 updated.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "db1096dfc552fe56e81431c85aa799222e7823122b204e027641a0007ed76ae4_132",
+          "distance": 0.5288947224617004
+        },
+        {
+          "filename": "OOSE EXPT 1-6 updated.pdf",
+          "page_number": 58,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\OOSE EXPT 1-6 updated.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "db1096dfc552fe56e81431c85aa799222e7823122b204e027641a0007ed76ae4_94",
+          "distance": 0.5755814909934998
+        },
+        {
+          "filename": "OOSE EXPT 1-6 updated.pdf",
+          "page_number": 2,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\OOSE EXPT 1-6 updated.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "db1096dfc552fe56e81431c85aa799222e7823122b204e027641a0007ed76ae4_7",
+          "distance": 0.5897748470306396
+        }
+      ],
+      "timestamp": "2026-06-22 15:05:18"
+    }
+  ]
+}

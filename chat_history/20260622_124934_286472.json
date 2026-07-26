@@ -1,0 +1,82 @@
+{
+  "session_id": "20260622_124934_286472",
+  "title": "smartplate?",
+  "created_at": "2026-06-22T12:49:34.286472",
+  "updated_at": "2026-06-22T12:55:06.388127",
+  "messages": [
+    {
+      "role": "user",
+      "content": "smartplate?",
+      "sources": [],
+      "timestamp": "2026-06-22 12:49:51"
+    },
+    {
+      "role": "assistant",
+      "content": "SmartPlate is a smart food redistribution platform that connects Donors, NGOs, Volunteers, and Admin to reduce food waste and ensure surplus food reaches people in need efficiently. It follows a demand-driven approach, where NGOs raise requests and donors fulfill them. The system uses rule-based scoring to prioritize requests and ensures transparency through monitoring by the Admin.",
+      "sources": [
+        {
+          "filename": "qsp (1).docx",
+          "page_number": 1,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\qsp (1).docx",
+          "doc_type": "docx",
+          "chunk_id": "8675d727eb0d5b771c97bbd89655433b2c5774c5427ee29d69ade261e65019bb_0",
+          "distance": 0.5292944312095642
+        },
+        {
+          "filename": "os lab.pdf",
+          "page_number": 33,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\os lab.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "5433768f2355dccd3890b34a08af15b6b930b7344e6987a6c15f40299852ed92_48",
+          "distance": 0.8391925692558289
+        },
+        {
+          "filename": "os lab.pdf",
+          "page_number": 12,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\os lab.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "5433768f2355dccd3890b34a08af15b6b930b7344e6987a6c15f40299852ed92_20",
+          "distance": 0.8739054203033447
+        }
+      ],
+      "timestamp": "2026-06-22 12:50:07"
+    },
+    {
+      "role": "user",
+      "content": "smartplate?",
+      "sources": [],
+      "timestamp": "2026-06-22 12:54:44"
+    },
+    {
+      "role": "assistant",
+      "content": "SmartPlate is a smart food redistribution platform that connects Donors, NGOs, Volunteers, and Admin to reduce food waste and ensure surplus food reaches people in need efficiently. It follows a demand-driven approach, where NGOs raise requests and donors fulfill them. The system uses rule-based scoring to prioritize requests and ensures transparency through monitoring by the Admin.",
+      "sources": [
+        {
+          "filename": "qsp (1).docx",
+          "page_number": 1,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\qsp (1).docx",
+          "doc_type": "docx",
+          "chunk_id": "8675d727eb0d5b771c97bbd89655433b2c5774c5427ee29d69ade261e65019bb_0",
+          "distance": 0.5292944312095642
+        },
+        {
+          "filename": "os lab.pdf",
+          "page_number": 33,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\os lab.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "5433768f2355dccd3890b34a08af15b6b930b7344e6987a6c15f40299852ed92_48",
+          "distance": 0.8391925692558289
+        },
+        {
+          "filename": "os lab.pdf",
+          "page_number": 12,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\os lab.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "5433768f2355dccd3890b34a08af15b6b930b7344e6987a6c15f40299852ed92_20",
+          "distance": 0.8739054203033447
+        }
+      ],
+      "timestamp": "2026-06-22 12:55:06"
+    }
+  ]
+}

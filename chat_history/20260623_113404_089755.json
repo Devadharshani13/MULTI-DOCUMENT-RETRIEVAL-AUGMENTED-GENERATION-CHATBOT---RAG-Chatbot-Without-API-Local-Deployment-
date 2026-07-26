@@ -1,0 +1,381 @@
+{
+  "session_id": "20260623_113404_089755",
+  "title": "how multi document rag chatbot works ?",
+  "created_at": "2026-06-23T11:34:04.340700",
+  "updated_at": "2026-06-25T12:56:12.086615",
+  "messages": [
+    {
+      "role": "user",
+      "content": "how multi document rag chatbot works ?",
+      "sources": [],
+      "timestamp": "2026-06-23 11:34:04"
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the provided document context, here's a concise explanation of how a Multi-Document RAG (Retrieval-Augmented Generation) Chatbot works:\n\n1. **File Roles & Responsibilities**:\n   - `app.py`: Handles user interactions and orchestrates the chatbot flow.\n   - `ingest.py`: Manages the ingestion of documents into the system.\n   - `loader.py`: Reads files from various sources (e.g., PDFs, text files).\n   - `chunker.py`: Splits the text content into smaller chunks for processing.\n   - `embeddings.py`: Generates embeddings for each chunk using a model like BERT or Sentence Transformers.\n   - `storage.py`: Manages storage operations, including storing embeddings in a database (e.g., ChromaDB).\n   - `document_manager.py`: Handles document management and deduplication.\n   - `rag.py`: Implements the retrieval and LLM generation logic to answer questions based on the documents.\n   - `pdf_viewer.py`: Provides functionality to display PDF pages.\n\n2. **Process Flow**:\n   - Users input a query or question.\n   - The chatbot uses `app.py` to handle user interactions.\n   - `ingest.py` loads relevant documents into memory.\n   - `loader.py` reads the content of these documents.\n   - `chunker.py` splits the text into smaller chunks.\n   - `embeddings.py` generates embeddings for each chunk.\n   - `storage.py` stores the embeddings in a database.\n   - `rag.py` retrieves relevant chunks based on the query and uses them to generate an answer using a language model like GPT-4 or OpenAI's API.\n\n3. **Key Components**:\n   - **Retrieval**: The chatbot uses embeddings to find the most relevant parts of the documents that can answer the user's question.\n   - **LLM Generation**: Once relevant chunks are identified, the chatbot generates a response using a language model to provide accurate and contextually appropriate answers.\n\nThis multi-document RAG Chatbot leverages advanced natural language processing techniques to handle complex queries across multiple documents efficiently.",
+      "sources": [
+        {
+          "filename": "ChatGPT Image Jun 22, 2026, 11_51_37 AM.png",
+          "page_number": 1,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\ChatGPT Image Jun 22, 2026, 11_51_37 AM.png",
+          "doc_type": "png",
+          "chunk_id": "f038967485d45757d570e4f6d1f1ee88a808d08e56207f34f70729c25fcdf155_0",
+          "distance": 0.3286316394805908,
+          "relevance_score": 67.1,
+          "text": "RAG CHATBOT PROJECT - FILE ROLES & RESPONSIBILITIES\nFile\nResponsibility\napp.py\nUl & Controller\ningest.py\nDocument Processing Pipeline\nloader.py\nRead Files\nchunker.py\nSplit Text\n0.12\nembeddings.py\n-0.34\nGenerate Embeddings\n0.88\nstorage.py\nChromaDB Operations\nchroma\ndocument_manager.py\nRegistry & Deduplication\nrag.py\nRetrieval + LLM Generation\npdf_viewer.py\nShow PDF Pages\nPDF"
+        }
+      ],
+      "timestamp": "2026-06-23 11:34:43"
+    },
+    {
+      "role": "user",
+      "content": "z score ?",
+      "sources": [],
+      "timestamp": "2026-06-23 11:49:43"
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the provided document context, the Z-score is a measure of how many standard deviations an element is from the mean in a data set. It is calculated using the formula:\n\n\\[ Z = \\frac{X - \\mu}{\\sigma} \\]\n\nwhere:\n- \\( X \\) is the value of the element,\n- \\( \\mu \\) is the mean of the data set,\n- \\( \\sigma \\) is the standard deviation of the data set.\n\nThe context mentions several examples where Z-scores are calculated, such as:\n\n1. In \"FDS RECORDD -135.pdf\" on page 48:\n   - The Z-score for a value of 10 with a mean of 225 is \\(-1.414\\).\n   - The Z-score for a value of 70 with a mean of 85 is \\(-0.707\\).\n\n2. In \"FDS unit 3 QB.pdf\" on page 6:\n   - The Z-score for a value of 85 with a mean of 70 is \\(1.5\\).\n   - The Z-score for a value of 100 with a mean of 100 is \\(0\\).\n\n3. In \"FDS unit 3 QB.pdf\" on page 22:\n   - The Z-scores for values of 70 and 100 are \\(-30\\) and \\(0\\) respectively.\n\n4. In \"23MA1401 UNIT V NOTES.pdf\" on page 11:\n   - The Z-score is calculated using the equations provided, but no specific value or mean is given in this context.\n\nIn summary, the Z-score is a statistical measure used to determine how many standard deviations an element is from the mean of a data set.",
+      "sources": [
+        {
+          "filename": "23MA1401 UNIT V NOTES.pdf",
+          "page_number": 12,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\23MA1401 UNIT V NOTES.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "53c04f83306579b46ae632631d9741e3277c8a03913c727822a2cbca31228810_21",
+          "distance": 0.49084484577178955,
+          "relevance_score": 50.9,
+          "text": "1\n)(217(20\n1 )1()1()2(\n\n\n zyx\n   \n              \n965.0\n)25.1)85.0(318(20\n1\n))(318(20\n1 )1()1()2(\n\n\n zxy  \n                   \n03.1\n)9.0(3)85.0(225(20\n1\n)(3)(225(20\n1 )1()1()2(\n\n\n yxz\n \n \nThird Iteration: \n                  ( )  \n \n  (    ( )    ( )) \n                         \n \n  (   (      )  (    )) \n                                   \n                  ( )  \n \n  (      ( )   ( ))"
+        },
+        {
+          "filename": "FDS RECORDD -135.pdf",
+          "page_number": 48,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\FDS RECORDD -135.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "b9ebcfc09f41b8d336a7dbb02c50df81f81e30999f26456be778a6ab3d41cc12_87",
+          "distance": 0.5397699475288391,
+          "relevance_score": 46.0,
+          "text": "Correlation Coefficient: 1.0 \n \nEnter your choice: 7 \nEnter elements (comma separated): 10,20,30,40,50 \n \nZ-Scores: [-1.414 -0.707  0.     0.707  1.414] \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n                                                                          \n \n \n                \n                Result: \n                        Thus, the menu-driven program for performing multiple statistical data analysis operations  \n                was executed successfully, and the results were obtained accurately for different user inputs."
+        },
+        {
+          "filename": "FDS unit 3 QB.pdf",
+          "page_number": 6,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\FDS unit 3 QB.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "6776e6705a11a7c11251a4da2ee95e071a81544b2127c30a35419d1f6f05bd3d_6",
+          "distance": 0.5906181335449219,
+          "relevance_score": 40.9,
+          "text": "exampledCaleulatigaz-sioe:\nO\nConideHhegollvcngexanpledexamsotex:\nZ=Xoy\nMean Siote(y）=10\ntandanddeviatisno):10\nZ=85-70=15=1.5\nsbtdert'sscote(x)=85\n(0\n10\ngrdepretattinofhenerelt:Jhez-scae15meansthe\nBteudent'ssuoei15Acendandderxiatisnabovethemean.\nanotherxtudentmoed6o"
+        },
+        {
+          "filename": "FDS unit 3 QB.pdf",
+          "page_number": 22,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\FDS unit 3 QB.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "6776e6705a11a7c11251a4da2ee95e071a81544b2127c30a35419d1f6f05bd3d_23",
+          "distance": 0.6179824471473694,
+          "relevance_score": 38.2,
+          "text": "classmAte\nDate\nPage\nGuven:Mean.y-100\nandauddleurating:15\nZ=X-M\nb\n(1)ZScotes Ruon Raw Suoves\nFescoeto:\nZ:70-100\n=-30\n15\n15\nveuyLowpetormanveconpauedteethers\nJoMoie100:\nZ:100-100\n15\nJhesoneloois exactly atthemean,representing\neveage\npefoemane,\nJoscoe130:\n2=130-100=\n30\n15\n15\nJheuae13ois2standaiddeviateonyabougHhemear\nendeating\nveuy\nhighpeuformane.\niPnopectionefCandidlater\nJnomtnextandaudNBmaltable\nP(Z<2）=0.9772\nP（272）-1-0.9972\n=0.0228\nJhimeanabmct2.28:dcandiddteseaboae130\nhughMoue."
+        },
+        {
+          "filename": "23MA1401 UNIT V NOTES.pdf",
+          "page_number": 11,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\23MA1401 UNIT V NOTES.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "53c04f83306579b46ae632631d9741e3277c8a03913c727822a2cbca31228810_19",
+          "distance": 0.6202647686004639,
+          "relevance_score": 38.0,
+          "text": "1\n))1(2)1(17(20\n1\n\nx  \n                 put \n1,1  zx  in the equation (2),  \n                 we get \n                    \n1\n)1)1(318(20\n1\n\ny  \n                 put \n1,1  yx in the equation (3),  \n                 we get  \n                   \n1\n)1(3)1(225(20\n1\n\nz  \n  \n      Hence the required solution is  \n1,1,1  zyx"
+        }
+      ],
+      "timestamp": "2026-06-23 11:50:39"
+    },
+    {
+      "role": "user",
+      "content": "z- score?",
+      "sources": [],
+      "timestamp": "2026-06-23 11:56:03"
+    },
+    {
+      "role": "user",
+      "content": "student who performed in critical  reading ?",
+      "sources": [],
+      "timestamp": "2026-06-23 12:27:34"
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the provided document context, the student who performed well in Critical Reading is:\n\n- **B**: Reading score of 70 and Math score of 520.\n- **E**: Reading score of 760 and Math score of 100.\n- **H**: Reading score of 750 and Math score of 560.\n\nThese students have high scores in both Critical Reading and Math, indicating they performed well in these subjects.",
+      "sources": [
+        {
+          "filename": "FDS unit 3 QB.pdf",
+          "page_number": 8,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\FDS unit 3 QB.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "6776e6705a11a7c11251a4da2ee95e071a81544b2127c30a35419d1f6f05bd3d_8",
+          "distance": 0.5778249502182007,
+          "relevance_score": 42.2,
+          "text": "clASSMAte\nDate\nPage\ntheneading slore(x)igreaterthanthemathcee(y),\nthepecntlleybeloetheequalscoteleie.\nStudenty:B,DandI\nReading skove>Math\nB:Reaclg70o,Math520\nH:Reading 750,Math560\np:Reading350,Math340\nI:Reading 300,Matr270\npHherestudentxperfoemedhetteeincaitialReadengthar\nuiMath.\nStudenbwho Bualiky fa thehonox pmgam:\nEugbility criteuia:Critial ReadingZ700\nMathz500\nJnom the scatleplot:\nE:Readeng760,MathT00\nH:Readng750,Math560\nB:Reading70o,Math520\nJheu,thedudentr uho Bualibey areB,EandH\nand Math &over:\nRelationhipbetveenCictialReading\nFnomthescatteplotHhepointrgeneralliynrearr\nLpucudarheadergmotexinreare.\nJhiyncdieatera poitienelationhip(poitiecovelatin\nbetueenCritialReadurgandmath&oler.\n(X)\nCouelatiinBetaueenFenaleandMaleCy)Etinates\nGrwin data:\nY(Male)\nx(Jemale)\nCeoxuple\n2\n1\nA\n力\n3\nB\n3\n2\nC\n2\n3\nD\n1\nE\n3\nE\n2"
+        },
+        {
+          "filename": "FDS unit 3 QB.pdf",
+          "page_number": 18,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\FDS unit 3 QB.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "6776e6705a11a7c11251a4da2ee95e071a81544b2127c30a35419d1f6f05bd3d_19",
+          "distance": 0.6420525312423706,
+          "relevance_score": 35.8,
+          "text": "ClASSMAte\nDate\nPage\nChemeanmeaneatremehighoLowvaluer uxally mvecloe\ntutneawenageilaterObseuatton\nexampletudentwhomoterveuy highinoneexammay\nscoveclorertthelamawenageitheuerteaan.\nCawe:latremevaleexcten orcurduetrandonvauatin,\ntemperauycondituinyelluuk.\nconcept,theymay malewnong derivionroconlumon\nJmpottane:thelpr analptundeutandnealrends\nindataand auoidmtakercauecdbymandomflutuatuin\nxppliatinr:\nJhixconeptiimpotantLimany areasmuh a:\neduatlon spet pegoumnie,Medialtuder\nBuureyrcleranalpir\nHandingflutiating\nBata:\nAnalptoftenuselorgerdeeuret,epecdtedmeanuemet\nondtcetitialmodeltoneduethefetorandom\nuetuatiinyandbetlelundertandealpatteinr.\n15moaks:\nGuwien:x=-0-80\n5\nX=5,y=60,8Sx=35,SSy=70,n=50\nRegremon\nEauation\nilleastSauage\nRearemineauatiin:Y:a+bx\nstep1:caliulcteslopeb\nSSy\nSSx\nQ8-0-\n35\n=-0.80√2\n=-0-80（1.414)\nb-1.13"
+        },
+        {
+          "filename": "FDS unit 3 QB.pdf",
+          "page_number": 16,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\FDS unit 3 QB.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "6776e6705a11a7c11251a4da2ee95e071a81544b2127c30a35419d1f6f05bd3d_17",
+          "distance": 0.6474484801292419,
+          "relevance_score": 35.3,
+          "text": "clASSmAte\nDate\nPage\nZ-scelexhielpconweutxauwxcovereitotandaudized\nsceler.Jhermakeriteaneitiompaepefoimaneauov\ndkerentmubyeebrewenibthey\nhawecierentmean and\nrtandaddeuratiins.\nJerex:Mathematixmean-65\nEngeinmean=10\n*AmoceT5nengliand5imathmaynetneprerert\nHheramepefoemaneLevel.\nBm米\nAz-scoteralleuuruuteseehaukcereauhcae&\nuomibymebyeitmean.\nJherelore,-Meter preuridefaiComperiwintetueen\nbpeetyuith\nholigterentqradungupemx\ntatuteialLootssuhasZ-meres,cotseladionandnearexion\nhelpanalyedata,endeutandrelatonninrhebtveen\nvauableyand\npnedit oetiomer.\nZ-Saoeand xtandardizurgBata:\nRanavalueAfiomthemean\nAzscoemeanues hew\nLiteumstandauddevtaliny\nx：value(85）-Atdentue\nZax-ey\n4:mean(70)\n=xtandand deuxabusn (1o)\nRuepperemath examhas\nZ85-70=1.5\n[0\nJhismeanstheaudentmoted1·5standaiddeviationy\nahpue Hhe mean.\nCornelatuinandnelatinhipbatueenvariobler:\nCorrelatuinmeauver thestrenghandduneituon\nofHhenelallonhephetaueentxovauabler.\nJhecduelatinCoeientrangerom-4 to+4"
+        }
+      ],
+      "timestamp": "2026-06-23 12:28:10"
+    },
+    {
+      "role": "user",
+      "content": "round robin program?",
+      "sources": [],
+      "timestamp": "2026-06-23 15:16:37"
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the provided document context, here is a summary of the Round Robin (RR) program:\n\n1. **Input**: The user inputs the number of processes and their burst times.\n\n2. **Initialization**:\n   - `n`: Number of processes.\n   - `qt`: Time slice for each process.\n   - `pid[i]`, `bt[i]`, `rem[i]`, `wt[i]`, `tat[i]`: Arrays to store process IDs, burst times, remaining burst times, waiting times, and turnaround times respectively.\n   - `sq`: Total time quantum used.\n   - `total_wt` and `total_tat`: Accumulators for total waiting time and total turnaround time.\n\n3. **Process Execution**:\n   - The program enters a loop that continues until all processes have completed their execution (`done == 1`).\n   - For each process, it checks if the remaining burst time is greater than zero.\n     - If true, it sets `done = 0`.\n     - If the remaining burst time is greater than the time slice (`qt`), it subtracts `qt` from the remaining burst time and adds `qt` to the total time quantum used (`sq`).\n     - If the remaining burst time is less than or equal to the time slice, it subtracts the remaining burst time from the total time quantum used (`sq`), calculates the waiting time as `sq - bt[i]`, the turnaround time as `bt[i] + wt[i]`, and sets the remaining burst time to zero.\n     - It also updates the total waiting time and total turnaround time.\n\n4. **Output**:\n   - The program prints a table showing process IDs, burst times, turnaround times, and waiting times.\n   - It calculates and displays the total turnaround time and total waiting time, as well as their averages.\n\n5. **Example Execution**:\n   - For 4 processes with burst times 10, 5, 10, and 2 respectively, and a time slice of 2:\n     - The output shows process IDs, burst times, turnaround times, and waiting times.\n     - It calculates the total turnaround time as 53 and the total waiting time as 26, with averages of 13.25 and 6.50 respectively.\n\nThis Round Robin program efficiently schedules processes using a fixed time slice, ensuring that all processes are executed within a given time frame.",
+      "sources": [
+        {
+          "filename": "os lab.pdf",
+          "page_number": 4,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\os lab.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "5433768f2355dccd3890b34a08af15b6b930b7344e6987a6c15f40299852ed92_6",
+          "distance": 0.5267127752304077,
+          "relevance_score": 47.3,
+          "text": "printf(\"Enter the process id,burst time of p%d : \", i + 1); \n        scanf(\"%d %d\", &pid[i], &bt[i]); \n        rem[i] = bt[i]; \n    } \n \n    // Round Robin Logic \n    while (1) { \n        int done = 1; \n \n        for (int i = 0; i < n; i++) { \n            if (rem[i] > 0) { \n                done = 0; \n \n                if (rem[i] > qt) { \n                    sq += qt; \n                    rem[i] -= qt; \n                } else { \n                    sq += rem[i]; \n                    wt[i] = sq - bt[i]; \n                    tat[i] = bt[i] + wt[i]; \n                    rem[i] = 0; \n \n                    total_wt += wt[i]; \n                    total_tat += tat[i]; \n                } \n            } \n        } \n \n        if (done == 1) \n            break; \n    } \n \n    printf(\"\\nProcess id\\tBurst Time\\tTurnaround Time\\twaiting Time\\n\"); \n    for (int i = 0; i < n; i++) \n        printf(\"P%d\\t\\t%d\\t\\t%d\\t\\t%d\\n\", pid[i], bt[i], tat[i], wt[i]);"
+        },
+        {
+          "filename": "os lab.pdf",
+          "page_number": 3,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\os lab.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "5433768f2355dccd3890b34a08af15b6b930b7344e6987a6c15f40299852ed92_4",
+          "distance": 0.534673810005188,
+          "relevance_score": 46.5,
+          "text": "return 0; \n} \n \n✅ What I reduced: \n Removed extra variables (avg_wt, avg_tat)  \n Combined waiting time + turnaround + totals in one loop  \n Shortened sorting logic formatting  \n Reduced unnecessary repetition  \n \n✅ Output (Same as yours) \nEnter the no. of process : 4 \nEnter the process id,burst time of p1 : 1 10 \nEnter the process id,burst time of p2 : 2 5 \nEnter the process id,burst time of p3 : 3 10 \nEnter the process id,burst time of p4 : 4 2 \n \nProcess id Burst Time Turnaround Time waiting Time \nP4  2  2  0 \nP2  5  7  2 \nP1  10  17  7 \nP3  10  27  17 \n \nTotal Trunaround time = 53 \nTotal waiting time = 26 \nAverage Trunaround Time = 13.250000 \nAverage waiting Time = 6.500000 \nRound Robin (Same Style as Your SJF) \n#include <stdio.h> \n \nint main() { \n    int n, qt, pid[20], bt[20], rem[20], wt[20], tat[20]; \n    int sq = 0; \n    float total_wt = 0, total_tat = 0; \n \n    printf(\"Enter the no. of process : \"); \n    scanf(\"%d\", &n); \n \n    printf(\"Enter the time slice : \");"
+        },
+        {
+          "filename": "os lab.pdf",
+          "page_number": 5,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\os lab.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "5433768f2355dccd3890b34a08af15b6b930b7344e6987a6c15f40299852ed92_8",
+          "distance": 0.6408977508544922,
+          "relevance_score": 35.9,
+          "text": " Same table format  \n Same total + average calculation  \n Clean loop structure like your SJF program  \n \n✅ Sample Output \nEnter the no. of process : 3 \nEnter the time slice : 2 \nEnter the process id,burst time of p1 : 1 4 \nEnter the process id,burst time of p2 : 2 6 \nEnter the process id,burst time of p3 : 3 8 \n \nProcess id Burst Time Turnaround Time waiting Time \nP1  4  8  4 \nP2  6  14  8 \nP3  8  18  10 \n \nTotal Trunaround time = 40 \nTotal waiting time = 22 \nAverage Trunaround Time = 13.333333 \nAverage waiting Time = 7.333333 \nPriority Scheduling (Short Clean Version) \n#include <stdio.h> \n \nint main() { \n    int n, pid[20], bt[20], pr[20], wt[20], tat[20], temp; \n    float total_wt = 0, total_tat = 0; \n \n    printf(\"Enter number of processes: \"); \n    scanf(\"%d\", &n); \n \n    for (int i = 0; i < n; i++) { \n        printf(\"\\nEnter Burst Time and Priority for Process P%d: \", i+1); \n        scanf(\"%d %d\", &bt[i], &pr[i]); \n        pid[i] = i + 1; \n    }"
+        },
+        {
+          "filename": "os lab.pdf",
+          "page_number": 2,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\os lab.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "5433768f2355dccd3890b34a08af15b6b930b7344e6987a6c15f40299852ed92_2",
+          "distance": 0.6492711305618286,
+          "relevance_score": 35.1,
+          "text": "The average of waiting time: 2.666667 \nThe turn around time : 6.000000 \nShort SJF Program (Same Output) \n#include <stdio.h> \n \nint main() { \n    int n, p[20], bt[20], wt[20], tat[20], temp; \n    float total_wt = 0, total_tat = 0; \n \n    printf(\"Enter the no. of process : \"); \n    scanf(\"%d\", &n); \n \n    for (int i = 0; i < n; i++) { \n        printf(\"Enter the process id,burst time of p%d : \", i + 1); \n        scanf(\"%d %d\", &p[i], &bt[i]); \n    } \n \n    // Sorting (SJF) \n    for (int i = 0; i < n - 1; i++) \n        for (int j = i + 1; j < n; j++) \n            if (bt[i] > bt[j]) { \n                temp = bt[i]; bt[i] = bt[j]; bt[j] = temp; \n                temp = p[i];  p[i] = p[j];  p[j] = temp; \n            } \n \n    wt[0] = 0; \n \n    for (int i = 0; i < n; i++) { \n        if (i > 0) \n            wt[i] = wt[i-1] + bt[i-1]; \n \n        tat[i] = bt[i] + wt[i]; \n \n        total_wt += wt[i]; \n        total_tat += tat[i]; \n    }"
+        }
+      ],
+      "timestamp": "2026-06-23 15:18:26"
+    },
+    {
+      "role": "user",
+      "content": "program of it",
+      "sources": [],
+      "timestamp": "2026-06-23 15:19:52"
+    },
+    {
+      "role": "assistant",
+      "content": "Information not found in uploaded documents.",
+      "sources": [],
+      "timestamp": "2026-06-23 15:19:52"
+    },
+    {
+      "role": "user",
+      "content": "its in os lab? check out and give program of round robin",
+      "sources": [],
+      "timestamp": "2026-06-23 15:21:11"
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the provided document context, here is the Round Robin (RR) program as described:\n\n```c\n#include <stdio.h>\n\nint main() {\n    int n, qt, pid[20], bt[20], rem[20], wt[20], tat[20];\n    int sq = 0;\n    float total_wt = 0, total_tat = 0;\n\n    printf(\"Enter the no. of process : \");\n    scanf(\"%d\", &n);\n\n    printf(\"Enter the time slice : \");\n    scanf(\"%d\", &qt);\n\n    for (int i = 0; i < n; i++) {\n        printf(\"Enter the process id,burst time of p%d : \", i + 1);\n        scanf(\"%d %d\", &pid[i], &bt[i]);\n        rem[i] = bt[i];\n    }\n\n    // Round Robin Logic\n    while (1) {\n        int done = 1;\n\n        for (int i = 0; i < n; i++) {\n            if (rem[i] > 0) {\n                done = 0;\n\n                if (rem[i] > qt) {\n                    sq += qt;\n                    rem[i] -= qt;\n                } else {\n                    sq += rem[i];\n                    wt[i] = sq - bt[i];\n                    tat[i] = bt[i] + wt[i];\n                    rem[i] = 0;\n\n                    total_wt += wt[i];\n                    total_tat += tat[i];\n                }\n            }\n        }\n\n        if (done == 1)\n            break;\n    }\n\n    printf(\"\\nProcess id\\tBurst Time\\tTurnaround Time\\twaiting Time\\n\");\n    for (int i = 0; i < n; i++)\n        printf(\"P%d\\t\\t%d\\t\\t%d\\t\\t%d\\n\", pid[i], bt[i], tat[i], wt[i]);\n\n    printf(\"Total Trunaround time = %d\\n\", total_tat);\n    printf(\"Total waiting time = %d\\n\", total_wt);\n    printf(\"Average Trunaround Time = %.5f\\n\", (float)total_tat / n);\n    printf(\"Average waiting Time = %.5f\\n\", (float)total_wt / n);\n\n    return 0;\n}\n```\n\nThis program calculates the Round Robin scheduling for a given number of processes, their burst times, and a time slice. It outputs the process IDs, burst times, turnaround times, and waiting times, as well as the total and average values.",
+      "sources": [
+        {
+          "filename": "os lab.pdf",
+          "page_number": 3,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\os lab.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "5433768f2355dccd3890b34a08af15b6b930b7344e6987a6c15f40299852ed92_4",
+          "distance": 0.6244727373123169,
+          "relevance_score": 37.6,
+          "text": "return 0; \n} \n \n✅ What I reduced: \n Removed extra variables (avg_wt, avg_tat)  \n Combined waiting time + turnaround + totals in one loop  \n Shortened sorting logic formatting  \n Reduced unnecessary repetition  \n \n✅ Output (Same as yours) \nEnter the no. of process : 4 \nEnter the process id,burst time of p1 : 1 10 \nEnter the process id,burst time of p2 : 2 5 \nEnter the process id,burst time of p3 : 3 10 \nEnter the process id,burst time of p4 : 4 2 \n \nProcess id Burst Time Turnaround Time waiting Time \nP4  2  2  0 \nP2  5  7  2 \nP1  10  17  7 \nP3  10  27  17 \n \nTotal Trunaround time = 53 \nTotal waiting time = 26 \nAverage Trunaround Time = 13.250000 \nAverage waiting Time = 6.500000 \nRound Robin (Same Style as Your SJF) \n#include <stdio.h> \n \nint main() { \n    int n, qt, pid[20], bt[20], rem[20], wt[20], tat[20]; \n    int sq = 0; \n    float total_wt = 0, total_tat = 0; \n \n    printf(\"Enter the no. of process : \"); \n    scanf(\"%d\", &n); \n \n    printf(\"Enter the time slice : \");"
+        },
+        {
+          "filename": "os lab.pdf",
+          "page_number": 4,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\os lab.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "5433768f2355dccd3890b34a08af15b6b930b7344e6987a6c15f40299852ed92_6",
+          "distance": 0.6328084468841553,
+          "relevance_score": 36.7,
+          "text": "printf(\"Enter the process id,burst time of p%d : \", i + 1); \n        scanf(\"%d %d\", &pid[i], &bt[i]); \n        rem[i] = bt[i]; \n    } \n \n    // Round Robin Logic \n    while (1) { \n        int done = 1; \n \n        for (int i = 0; i < n; i++) { \n            if (rem[i] > 0) { \n                done = 0; \n \n                if (rem[i] > qt) { \n                    sq += qt; \n                    rem[i] -= qt; \n                } else { \n                    sq += rem[i]; \n                    wt[i] = sq - bt[i]; \n                    tat[i] = bt[i] + wt[i]; \n                    rem[i] = 0; \n \n                    total_wt += wt[i]; \n                    total_tat += tat[i]; \n                } \n            } \n        } \n \n        if (done == 1) \n            break; \n    } \n \n    printf(\"\\nProcess id\\tBurst Time\\tTurnaround Time\\twaiting Time\\n\"); \n    for (int i = 0; i < n; i++) \n        printf(\"P%d\\t\\t%d\\t\\t%d\\t\\t%d\\n\", pid[i], bt[i], tat[i], wt[i]);"
+        },
+        {
+          "filename": "os lab.pdf",
+          "page_number": 6,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\os lab.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "5433768f2355dccd3890b34a08af15b6b930b7344e6987a6c15f40299852ed92_11",
+          "distance": 0.6468523144721985,
+          "relevance_score": 35.3,
+          "text": "✅ Output (Same Logic) \nEnter number of processes: 4 \n \nEnter Burst Time and Priority for Process P1: 10 3 \nEnter Burst Time and Priority for Process P2: 5 1 \nEnter Burst Time and Priority for Process P3: 8 4 \nEnter Burst Time and Priority for Process P4: 6 2 \n \nProcess Burst Time Priority Waiting Time Turnaround Time \nP2  5  1  0  5 \nP4  6  2  5  11 \nP1  10  3  11  21 \nP3  8  4  21  29"
+        }
+      ],
+      "timestamp": "2026-06-23 15:22:20"
+    },
+    {
+      "role": "user",
+      "content": "prompt me to learn the rag chatbot",
+      "sources": [],
+      "timestamp": "2026-06-23 15:31:07"
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the provided document context, here are some steps you can follow to learn about the RAG (Retrieval-Augmented Generation) Chatbot:\n\n1. **Understand the Project Structure**:\n   - The project is organized into several files with specific responsibilities.\n   - Key files include `app.py` for the user interface and controller logic, `ingest.py` for document processing pipeline, `loader.py` for reading files, `chunker.py` for splitting text, `embeddings.py` for generating embeddings, `storage.py` for ChromaDB operations, `document_manager.py` for registry and deduplication, `rag.py` for retrieval and LLM generation, and `pdf_viewer.py` for showing PDF pages.\n\n2. **Read the File Roles**:\n   - Each file has a specific role in the project.\n   - For example, `app.py` handles user interactions and controller logic, while `ingest.py` processes documents to prepare them for embedding.\n\n3. **Explore the Document Processing Pipeline**:\n   - The pipeline involves reading files, splitting text into chunks, generating embeddings, and storing them using ChromaDB.\n\n4. **Understand Retrieval-Augmented Generation (RAG)**:\n   - RAG combines retrieval from a database with language model generation to provide contextually relevant responses.\n   - This approach helps in improving the accuracy and relevance of chatbot responses by leveraging pre-existing knowledge stored in databases.\n\n5. **Learn about ChromaDB**:\n   - ChromaDB is an open-source vector database that can be used for storing embeddings efficiently.\n   - It supports fast retrieval based on semantic similarity, which is crucial for RAG applications.\n\n6. **Understand the Retrieval and LLM Generation Process**:\n   - The `rag.py` file likely contains logic for retrieving relevant documents from ChromaDB and generating responses using a language model like OpenAI's GPT-3 or similar models.\n\n7. **Explore PDF Viewer Functionality**:\n   - The `pdf_viewer.py` file provides functionality to display PDF pages, which can be useful for integrating with chatbot interactions that involve document content.\n\nBy following these steps, you can gain a comprehensive understanding of the RAG Chatbot project and its components.",
+      "sources": [
+        {
+          "filename": "ChatGPT Image Jun 22, 2026, 11_51_37 AM.png",
+          "page_number": 1,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\ChatGPT Image Jun 22, 2026, 11_51_37 AM.png",
+          "doc_type": "png",
+          "chunk_id": "f038967485d45757d570e4f6d1f1ee88a808d08e56207f34f70729c25fcdf155_0",
+          "distance": 0.434200644493103,
+          "relevance_score": 56.6,
+          "text": "RAG CHATBOT PROJECT - FILE ROLES & RESPONSIBILITIES\nFile\nResponsibility\napp.py\nUl & Controller\ningest.py\nDocument Processing Pipeline\nloader.py\nRead Files\nchunker.py\nSplit Text\n0.12\nembeddings.py\n-0.34\nGenerate Embeddings\n0.88\nstorage.py\nChromaDB Operations\nchroma\ndocument_manager.py\nRegistry & Deduplication\nrag.py\nRetrieval + LLM Generation\npdf_viewer.py\nShow PDF Pages\nPDF"
+        }
+      ],
+      "timestamp": "2026-06-23 15:32:04"
+    },
+    {
+      "role": "user",
+      "content": "hii",
+      "sources": [],
+      "timestamp": "2026-06-24 21:33:23"
+    },
+    {
+      "role": "user",
+      "content": "how smartplate works?",
+      "sources": [],
+      "timestamp": "2026-06-24 21:33:53"
+    },
+    {
+      "role": "user",
+      "content": "hii",
+      "sources": [],
+      "timestamp": "2026-06-24 21:37:29"
+    },
+    {
+      "role": "assistant",
+      "content": "Information not found in uploaded documents.",
+      "sources": [],
+      "timestamp": "2026-06-24 21:37:30",
+      "token_usage": null
+    },
+    {
+      "role": "user",
+      "content": "how smartplate works? only ngo",
+      "sources": [],
+      "timestamp": "2026-06-24 21:37:45"
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the provided document context, here's a summary of how SmartPlate works for NGOs:\n\n1. **Requesting Food**:\n   - NGOs raise requests specifying their food requirement, location, and urgency.\n   - The system prioritizes these requests using rule-based scoring.\n\n2. **Donor Fulfillment**:\n   - Donors view the requests and accept them based on their availability.\n   - Once accepted, donors are assigned to pick up and deliver the food.\n\n3. **Delivery Process**:\n   - Food is delivered with proof of delivery, including a geo-tag and timestamp.\n   - This ensures transparency in the distribution process.\n\n4. **Monitoring and Verification**:\n   - Admins monitor the entire process to ensure trust and verification of deliveries.\n\n5. **Transparent Redistribution Cycle**:\n   - The system creates a complete, transparent redistribution cycle from NGO requests to donor fulfillment and delivery.\n\nThis workflow is designed to efficiently reduce food waste and ensure that surplus food reaches people in need.",
+      "sources": [
+        {
+          "filename": "qsp (1).docx",
+          "page_number": 1,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\qsp (1).docx",
+          "doc_type": "docx",
+          "chunk_id": "8675d727eb0d5b771c97bbd89655433b2c5774c5427ee29d69ade261e65019bb_0",
+          "distance": 0.3742442727088928,
+          "relevance_score": 62.6,
+          "text": "1. Project Overview (What it is)\nSmartPlate is a smart food redistribution platform that connects Donors, NGOs, Volunteers, and Admin to reduce food waste and ensure surplus food reaches people in need efficiently.\nIt follows a demand-driven approach, where NGOs raise requests and donors fulfill them.\n⚙️ 2. How the System Works (Workflow)\nNGO raises a request → with food requirement, location, urgency\nSystem prioritizes requests → using rule-based scoring\nDonors view requests → and accept based on availability\nVolunteer gets assigned → for pickup & delivery\nFood is delivered → with proof (geo-tag + timestamp)\nAdmin monitors everything → ensures trust & verification\n👉 This creates a complete, transparent redistribution cycle\n🏗️ 3. Project Structure (Architecture)\n📌 Frontend (Client Side)\nBuilt using React.js + Tailwind CSS\nHandles:\nUI (dashboards)\nForms (login, donation, requests)\nAPI calls to backend\n📌 Backend (Server Side)\nBuilt using Python (Flask)\nHandles:\nBusiness logic\n\n...[next snippet]...\n\n🔹 Step 2: Frontend Deployment\nBuild React app:\nnpm run build\nDeploy on:\nNetlify / Vercel\n🔹 Step 3: Connect Frontend & Backend\nUse API URLs in React\nEnable CORS in Flask\n🔹 Step 4: Database Setup\nUse SQLite (local)\nOr shift to cloud DB for scaling\n🔹 Step 5: Testing\nCheck:\nLogin flow\nRequest flow\nDashboard access\n🔹 Step 6: Final Deployment\nEnsure:\nAll APIs working\nUI responsive\nSecurity enabled\n🔐 9. Security Used\nAuthentication (login system)\nSession handling\nCORS protection\nRole-based access\nFirewall Used in SmartPlate\nSmartPlate primarily relies on application-level security and platform-based firewall protection rather than a custom-built firewall.\n✅ 1. Cloud/Hosting Firewall (Implicit)\nIf deployed on Render / Vercel / Netlify / Railway\nThey provide built-in firewall and network security\n👉 Protects against:\nUnauthorized access\nDDoS attacks\nMalicious traffic\n✅ 2. Application-Level Security (Acts like Firewall)\nCORS Middleware → Controls which domains can access backend"
+        }
+      ],
+      "timestamp": "2026-06-24 21:38:36",
+      "token_usage": null
+    },
+    {
+      "role": "user",
+      "content": "smartplate working highly on ngo?",
+      "sources": [],
+      "timestamp": "2026-06-25 12:51:57"
+    },
+    {
+      "role": "assistant",
+      "content": "Yes, SmartPlate is highly focused on NGOs. The project structure and workflow clearly indicate that it prioritizes NGO requests and their fulfillment:\n\n1. **Project Overview**: SmartPlate is described as a platform for connecting Donors, NGOs, Volunteers, and Admins to reduce food waste and ensure surplus food reaches people in need efficiently.\n\n2. **Workflow**: \n   - NGOs raise requests specifying their food requirement, location, and urgency.\n   - The system prioritizes these requests using rule-based scoring.\n   - Donors view the requests and accept them based on their availability.\n\n3. **Project Structure**: \n   - The frontend is built using React.js + Tailwind CSS, which handles UI components and forms for NGO requests and donations.\n   - The backend is built using Python (Flask), which handles business logic related to NGO requests and donor fulfillment.\n\nThese points clearly show that SmartPlate is designed with NGOs at the core of its operations.",
+      "sources": [
+        {
+          "filename": "qsp (1).docx",
+          "page_number": 1,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\qsp (1).docx",
+          "doc_type": "docx",
+          "chunk_id": "8675d727eb0d5b771c97bbd89655433b2c5774c5427ee29d69ade261e65019bb_0",
+          "distance": 0.42364782094955444,
+          "relevance_score": 57.6,
+          "text": "1. Project Overview (What it is)\nSmartPlate is a smart food redistribution platform that connects Donors, NGOs, Volunteers, and Admin to reduce food waste and ensure surplus food reaches people in need efficiently.\nIt follows a demand-driven approach, where NGOs raise requests and donors fulfill them.\n⚙️ 2. How the System Works (Workflow)\nNGO raises a request → with food requirement, location, urgency\nSystem prioritizes requests → using rule-based scoring\nDonors view requests → and accept based on availability\nVolunteer gets assigned → for pickup & delivery\nFood is delivered → with proof (geo-tag + timestamp)\nAdmin monitors everything → ensures trust & verification\n👉 This creates a complete, transparent redistribution cycle\n🏗️ 3. Project Structure (Architecture)\n📌 Frontend (Client Side)\nBuilt using React.js + Tailwind CSS\nHandles:\nUI (dashboards)\nForms (login, donation, requests)\nAPI calls to backend\n📌 Backend (Server Side)\nBuilt using Python (Flask)\nHandles:\nBusiness logic"
+        }
+      ],
+      "timestamp": "2026-06-25 12:52:55",
+      "token_usage": null
+    },
+    {
+      "role": "user",
+      "content": "how chatbot works?",
+      "sources": [],
+      "timestamp": "2026-06-25 12:55:31"
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the provided document context, here's a summary of how the ChatBot works:\n\n1. **Login Module**:\n   - The login module provides entry to the system or website.\n   - It offers two types of login: Admin login and Student login.\n\n2. **Administrator Module**:\n   - This module allows administrators to enter their user name and password.\n   - Once logged in, they can access an administrator page with two sub-modules:\n     - **Student Addition/Updation/Deletion**: Students are added, updated, or deleted based on their branch.\n     - **Notice/Attendance/Result Generation**: Information about notices, attendance, and internal results is generated.\n\n3. **Student Module**:\n   - This module allows students to enter their student ID and password.\n   - Once logged in, they can access the following pages:\n     - **Profile View**: Students can view their profile information.\n\nThis workflow demonstrates how the ChatBot handles user authentication and provides different functionalities based on the type of login used.",
+      "sources": [
+        {
+          "filename": "ChatGPT Image Jun 22, 2026, 11_51_37 AM.png",
+          "page_number": 1,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\ChatGPT Image Jun 22, 2026, 11_51_37 AM.png",
+          "doc_type": "png",
+          "chunk_id": "f038967485d45757d570e4f6d1f1ee88a808d08e56207f34f70729c25fcdf155_0",
+          "distance": 0.5525312423706055,
+          "relevance_score": 44.7,
+          "text": "RAG CHATBOT PROJECT - FILE ROLES & RESPONSIBILITIES\nFile\nResponsibility\napp.py\nUl & Controller\ningest.py\nDocument Processing Pipeline\nloader.py\nRead Files\nchunker.py\nSplit Text\n0.12\nembeddings.py\n-0.34\nGenerate Embeddings\n0.88\nstorage.py\nChromaDB Operations\nchroma\ndocument_manager.py\nRegistry & Deduplication\nrag.py\nRetrieval + LLM Generation\npdf_viewer.py\nShow PDF Pages\nPDF"
+        },
+        {
+          "filename": "OOSE EXPT 1-6 updated.pdf",
+          "page_number": 27,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\OOSE EXPT 1-6 updated.pdf",
+          "doc_type": "pdf",
+          "chunk_id": "db1096dfc552fe56e81431c85aa799222e7823122b204e027641a0007ed76ae4_52",
+          "distance": 0.6487162113189697,
+          "relevance_score": 35.1,
+          "text": "27  \n4.1 LOGIN MODULE: \nThe purpose of this module is to provide entry to the system or website. Based \non the type of login, the user is provided with various facilities and functionalities. \nThe main function of this module is to allow the user to use SMS. This module \nprovides two types of login: Admin login and Student login \n \n4.2 ADMINISTRATOR MODULE: \nIn this module when the administrator will enter his/her user name and \npassword, then he/she will enter in to the administrator page and this page consists \nof two following sub modules. \n Student Addition/ Updation / Deletion: \nIn SMS each Student is added, updated or deleted according to its branch. \n Notice/Attendance/Result Generation: \nIn SMS information about notice, attendance and Internal result is generated. \n4.3 STUDENT MODULE: \nIn this module when a user enters his student id and password, then he can visit all \nthe following pages. \n Profile View:"
+        }
+      ],
+      "timestamp": "2026-06-25 12:56:12",
+      "token_usage": null
+    }
+  ]
+}

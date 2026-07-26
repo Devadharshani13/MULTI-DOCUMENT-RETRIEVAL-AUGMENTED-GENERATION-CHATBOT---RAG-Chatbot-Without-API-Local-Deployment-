@@ -1,0 +1,101 @@
+{
+  "session_id": "20260708_053504_612239",
+  "title": "hi",
+  "created_at": "2026-07-08T05:35:28.851491",
+  "updated_at": "2026-07-08T05:36:54.467255",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hi",
+      "sources": [],
+      "timestamp": "2026-07-08 05:35:28"
+    },
+    {
+      "role": "assistant",
+      "content": "Information not found in uploaded documents.",
+      "sources": [],
+      "timestamp": "2026-07-08 05:35:38",
+      "token_usage": null
+    },
+    {
+      "role": "user",
+      "content": "hii\\",
+      "sources": [],
+      "timestamp": "2026-07-08 05:35:47"
+    },
+    {
+      "role": "assistant",
+      "content": "Information not found in uploaded documents.",
+      "sources": [],
+      "timestamp": "2026-07-08 05:35:47",
+      "token_usage": null
+    },
+    {
+      "role": "user",
+      "content": "ai",
+      "sources": [],
+      "timestamp": "2026-07-08 05:36:07"
+    },
+    {
+      "role": "assistant",
+      "content": "Information not found in uploaded documents.",
+      "sources": [],
+      "timestamp": "2026-07-08 05:36:07",
+      "token_usage": null
+    },
+    {
+      "role": "user",
+      "content": "ml",
+      "sources": [],
+      "timestamp": "2026-07-08 05:36:15"
+    },
+    {
+      "role": "assistant",
+      "content": "Information not found in uploaded documents.",
+      "sources": [],
+      "timestamp": "2026-07-08 05:36:15",
+      "token_usage": null
+    },
+    {
+      "role": "user",
+      "content": "plate",
+      "sources": [],
+      "timestamp": "2026-07-08 05:36:24"
+    },
+    {
+      "role": "assistant",
+      "content": "Information not found in uploaded documents.",
+      "sources": [],
+      "timestamp": "2026-07-08 05:36:24",
+      "token_usage": null
+    },
+    {
+      "role": "user",
+      "content": "smartplate?",
+      "sources": [],
+      "timestamp": "2026-07-08 05:36:35"
+    },
+    {
+      "role": "assistant",
+      "content": "SmartPlate is a smart food redistribution platform that connects Donors, NGOs, Volunteers, and Admin to reduce food waste and ensure surplus food reaches people in need efficiently. It follows a demand-driven approach, where NGOs raise requests and donors fulfill them. The system prioritizes requests using rule-based scoring, and volunteers are assigned for pickup and delivery. Food is delivered with proof (geo-tag + timestamp), and the admin monitors everything to ensure trust and verification.",
+      "sources": [
+        {
+          "filename": "qsp (1).docx",
+          "page_number": 1,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\qsp (1).docx",
+          "doc_type": "docx",
+          "chunk_id": "8675d727eb0d5b771c97bbd89655433b2c5774c5427ee29d69ade261e65019bb_0",
+          "distance": 0.5292944312095642,
+          "relevance_score": 47.1,
+          "text": "1. Project Overview (What it is)\nSmartPlate is a smart food redistribution platform that connects Donors, NGOs, Volunteers, and Admin to reduce food waste and ensure surplus food reaches people in need efficiently.\nIt follows a demand-driven approach, where NGOs raise requests and donors fulfill them.\n⚙️ 2. How the System Works (Workflow)\nNGO raises a request → with food requirement, location, urgency\nSystem prioritizes requests → using rule-based scoring\nDonors view requests → and accept based on availability\nVolunteer gets assigned → for pickup & delivery\nFood is delivered → with proof (geo-tag + timestamp)\nAdmin monitors everything → ensures trust & verification\n👉 This creates a complete, transparent redistribution cycle\n🏗️ 3. Project Structure (Architecture)\n📌 Frontend (Client Side)\nBuilt using React.js + Tailwind CSS\nHandles:\nUI (dashboards)\nForms (login, donation, requests)\nAPI calls to backend\n📌 Backend (Server Side)\nBuilt using Python (Flask)\nHandles:\nBusiness logic"
+        }
+      ],
+      "timestamp": "2026-07-08 05:36:54",
+      "token_usage": {
+        "prompt_tokens": 483,
+        "completion_tokens": 91,
+        "total_tokens": 574
+      }
+    }
+  ]
+}

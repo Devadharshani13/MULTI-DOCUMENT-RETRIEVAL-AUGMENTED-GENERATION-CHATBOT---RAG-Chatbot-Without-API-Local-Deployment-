@@ -1,0 +1,32 @@
+{
+  "session_id": "20260625_125654_180428",
+  "title": "chatbot ?",
+  "created_at": "2026-06-25T12:57:01.827182",
+  "updated_at": "2026-06-25T12:57:10.761134",
+  "messages": [
+    {
+      "role": "user",
+      "content": "chatbot ?",
+      "sources": [],
+      "timestamp": "2026-06-25 12:57:01"
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the provided document context, there is no mention of a \"chatbot\" in any of the listed file roles or responsibilities. The closest related term is \"RAG CHATBOT PROJECT,\" which refers to a project involving retrieval augmented generation (RAG) for chatbots.",
+      "sources": [
+        {
+          "filename": "ChatGPT Image Jun 22, 2026, 11_51_37 AM.png",
+          "page_number": 1,
+          "filepath": "C:\\Users\\sriram\\Desktop\\rag_chatbot\\documents\\ChatGPT Image Jun 22, 2026, 11_51_37 AM.png",
+          "doc_type": "png",
+          "chunk_id": "f038967485d45757d570e4f6d1f1ee88a808d08e56207f34f70729c25fcdf155_0",
+          "distance": 0.563564658164978,
+          "relevance_score": 43.6,
+          "text": "RAG CHATBOT PROJECT - FILE ROLES & RESPONSIBILITIES\nFile\nResponsibility\napp.py\nUl & Controller\ningest.py\nDocument Processing Pipeline\nloader.py\nRead Files\nchunker.py\nSplit Text\n0.12\nembeddings.py\n-0.34\nGenerate Embeddings\n0.88\nstorage.py\nChromaDB Operations\nchroma\ndocument_manager.py\nRegistry & Deduplication\nrag.py\nRetrieval + LLM Generation\npdf_viewer.py\nShow PDF Pages\nPDF"
+        }
+      ],
+      "timestamp": "2026-06-25 12:57:10",
+      "token_usage": null
+    }
+  ]
+}
