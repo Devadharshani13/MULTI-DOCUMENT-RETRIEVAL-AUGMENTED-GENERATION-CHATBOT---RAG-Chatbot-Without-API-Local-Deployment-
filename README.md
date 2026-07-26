@@ -31,9 +31,9 @@ The application processes documents locally, generates embeddings using **MiniLM
 
 # 🏗️ System Architecture
 
-```
+
 ![image_alt](https://github.com/Devadharshani13/MULTI-DOCUMENT-RETRIEVAL-AUGMENTED-GENERATION-CHATBOT---RAG-Chatbot-Without-API-Local-Deployment-/blob/main/screenshot/rag%20chatbot%20-%20without%20api.png?raw=true)
-```
+
 
 ---
 
@@ -53,10 +53,10 @@ The application processes documents locally, generates embeddings using **MiniLM
 
 # 📂 Project Structure
 
-```
 RAG-Chatbot/
+
 ![image_alt](https://github.com/Devadharshani13/MULTI-DOCUMENT-RETRIEVAL-AUGMENTED-GENERATION-CHATBOT---RAG-Chatbot-Without-API-Local-Deployment-/blob/main/screenshot/code%20structure.png?raw=true)
-```
+
 
 ---
 
